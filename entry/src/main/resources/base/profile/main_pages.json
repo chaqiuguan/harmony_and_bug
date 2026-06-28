@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/SystemCheck",
+    "pages/TaskList",
+    "pages/ExecutePage",
+    "pages/TaskHistory",
+    "pages/Index"
+  ]
+}
